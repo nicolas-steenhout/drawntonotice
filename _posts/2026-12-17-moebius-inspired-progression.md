@@ -1,7 +1,7 @@
 ---
 layout: post
 title: A sketch inspired by Mœbius
-tags: Sketches Ink Watercolor
+tags: Sketches Ink Watercolor Commissions
 ---
 
 A friend asked me if he could commission a sketch. I told him I’d do one for him. Which was all fine and good, except I had no idea what to sketch!
