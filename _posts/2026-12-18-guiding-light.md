@@ -4,6 +4,7 @@ title: Guiding light
 tags: Sketches Ink Watercolor
 excerpt: I did this sketch to celebrate one of the senior leaders at the company I work for. She’s been with the company for 18 years.
 ---
+
 I did this sketch to celebrate one of the senior leaders at the company I work for. She’s been with the company for 18 years.
 
 ![Ink and watercolor sketch of a weathered white lighthouse on a rocky point. Its yellow lamp casts a wide white beam across a stormy grey sky. Two gulls fly through the beam. Below, a small sailboat heads out to sea, leaving a white wake in the blue-green water.](/images/2026-12-18-guiding-light-01.jpg)
