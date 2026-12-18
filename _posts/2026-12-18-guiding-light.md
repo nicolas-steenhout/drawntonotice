@@ -2,7 +2,6 @@
 layout: post
 title: Guiding light
 tags: Sketches Ink Watercolor
-excerpt: I did this sketch to celebrate one of the senior leaders at the company I work for. She’s been with the company for 18 years.
 ---
 
 I did this sketch to celebrate one of the senior leaders at the company I work for. She’s been with the company for 18 years.
